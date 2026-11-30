@@ -1,4 +1,4 @@
-# Password Keeper App
+# Password Keeper API
 
 **Author:** Daniel Durant
 
