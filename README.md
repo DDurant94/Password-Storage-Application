@@ -4,7 +4,7 @@
 
 ## About
 
-Password Keeper is a Flask-based password management API for storing and retrieving passwords securely. It also includes features for generating new passwords and tracking password history. This project is built for a micro service architecture.
+Password Keeper is a Flask-based password management API for storing and retrieving passwords securely (mySQL). It also includes features for generating new passwords and tracking password history. This project is built for a micro service architecture.
 
 ## Version
 
