@@ -1,4 +1,4 @@
-# Password Keeper **(API)**
+# Password Keeper
 
 **Author:** Daniel Durant
 
