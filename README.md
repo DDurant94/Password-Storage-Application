@@ -30,7 +30,7 @@ Current API Version: 1.00.01.01
 
 ## Front-End Progress
 
-Front-End is currently under construction.
+Front-End is currently under construction. (React Application)
 
 ## Requirements
 
