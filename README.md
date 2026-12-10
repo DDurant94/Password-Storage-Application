@@ -1,4 +1,4 @@
-# Password Keeper
+ # Password Keeper
 
 **Author:** Daniel Durant
 
@@ -195,5 +195,5 @@ Because this is a password storage application, make sure secrets, database cred
 
 ## Upcoming features
 
-- SQL injection testing (pre-deployment)
--
+- SQL injection testing (pre-deployment test)
+- Password History Checker (6 months+)
