@@ -170,7 +170,7 @@ Use `develop` as your "next version" branch:
 
 If you are not deploying yet, you can ignore `.github/workflows/deploy.yaml`. Your CI checks in `.github/workflows/main.yaml` still run on push/PR and validate tests.
 
-### **Deployment Secrets**
+### Deployment Secrets
 
 Configure these repository/environment secrets for SSH deploys:
 
