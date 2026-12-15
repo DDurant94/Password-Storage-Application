@@ -189,7 +189,7 @@ Configure these repository/environment secrets for SSH deploys:
 
 In GitHub settings, protect `main` and require the CI check from `.github/workflows/main.yaml` before merge. This enforces testing before code lands in production.
 
-### Security Notes
+## Security Notes
 
 Because this is a password storage application, make sure secrets, database credentials, and any encryption keys are never committed to the repository.
 
