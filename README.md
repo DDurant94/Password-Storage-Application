@@ -8,7 +8,7 @@ Password Keeper is a Flask-based password management API for storing and retriev
 
 ## Version
 
-Current API Version: 1.00.01
+Current API Version: 1.00.01.00
 
 ## Features
 
