@@ -87,6 +87,7 @@ if __name__ == "__main__":
     configure_rate_limit()
 
     with app.app_context():
+        # Do not use this unless you want to clear all data for the Database
         # db.drop_all()
         db.create_all()
 
