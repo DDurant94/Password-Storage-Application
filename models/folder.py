@@ -1,6 +1,5 @@
 from database import db, Base
 from sqlalchemy.orm import Mapped, mapped_column, backref
-# from sqlalchemy import ForeignKeyConstraint
 from typing import List
 import datetime
 
@@ -17,5 +16,5 @@ class Folder(Base):
   children_folders: Mapped[List["Folder"]] = db.relationship(backref=backref('parent',  
                                                                              remote_side = [folder_id],
                                                                              lazy="subquery"),
-                                                             cascade="all, delete-orphan",
-                                                             single_parent=True)
+                                                                             cascade="all, delete-orphan",
+                                                                             single_parent=True)
