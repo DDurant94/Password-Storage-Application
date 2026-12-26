@@ -1,7 +1,6 @@
 from database import db
 
 from sqlalchemy.orm import Session
-from sqlalchemy import select
 
 from services.passwordHistService import save as history_log, delete as hist_delete
 
