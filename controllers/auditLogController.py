@@ -1,4 +1,4 @@
-from flask import jsonify, request
+from flask import request
 
 from utils.errorHandlers import ApiError, internal_server_error_response, value_error_response
 from utils.utils import token_required
