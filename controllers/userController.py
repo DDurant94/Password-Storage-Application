@@ -17,6 +17,7 @@ class UserController:
 
     def save(self):
         try:
+            
             user_data = self._schema.load(request.get_json(silent=True))
         except ValidationError as err:
             return jsonify(err.messages), 400
@@ -24,6 +25,7 @@ class UserController:
             return invalid_request_body_response()
 
         try:
+            
             user_save = self._service.save(user_data)
         except ApiError:
             raise
@@ -40,6 +42,7 @@ class UserController:
     @token_required
     def find_by_id(self, user_id):
         try:
+            
             user = self._service.find_by_id(int(user_id))
             return self._schema.jsonify(user), 200
         except ValueError as err:
@@ -50,6 +53,7 @@ class UserController:
     @token_required
     def update(self, user_id):
         try:
+            
             user_data = self._schema.load(request.get_json(silent=True))
         except ValidationError as err:
             return jsonify(err.messages), 400
@@ -57,6 +61,7 @@ class UserController:
             return invalid_request_body_response()
 
         try:
+            
             updated_user = self._service.update(user_data, user_id)
         except ApiError:
             raise
@@ -72,6 +77,7 @@ class UserController:
 
     def login_user(self):
         try:
+            
             user_data = request.get_json(silent=True) or {}
             user = self._service.login_user(user_data.get('username'), user_data.get('password'))
         except ApiError:
@@ -93,6 +99,7 @@ class UserController:
             return error_response("refresh_token is required", 400)
 
         try:
+            
             refreshed = self._service.refresh_user_token(refresh_token)
             return jsonify(refreshed), 200
         except ApiError:
@@ -109,6 +116,7 @@ class UserController:
             return error_response("refresh_token is required", 400)
 
         try:
+            
             result = self._service.revoke_refresh_token(refresh_token)
             return jsonify(result), 200
         except ApiError:
@@ -121,6 +129,7 @@ class UserController:
     @token_required
     def logout_all_user_sessions(self, user_id):
         try:
+            
             result = self._service.revoke_all_refresh_tokens(user_id)
             return jsonify(result), 200
         except ValueError as err:
@@ -131,6 +140,7 @@ class UserController:
     @token_required
     def delete(self, user_id):
         try:
+            
             user = self._service.delete(user_id)
         except ValueError as err:
             return value_error_response(err)
